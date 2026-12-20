@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "git status",
+    "slug": "01-git-status",
+    "body": "working tree state, staged vs unstaged",
+    "meta": {
+      "command": "git status",
+      "what it does": "working tree state, staged vs unstaged"
+    }
+  },
+  {
+    "id": 2,
+    "title": "git log --oneline --graph",
+    "slug": "02-git-log-oneline-graph",
+    "body": "compact history with branch graph",
+    "meta": {
+      "command": "git log --oneline --graph",
+      "what it does": "compact history with branch graph"
+    }
+  },
+  {
+    "id": 3,
+    "title": "git branch -a",
+    "slug": "03-git-branch-a",
+    "body": "list local and remote branches",
+    "meta": {
+      "command": "git branch -a",
+      "what it does": "list local and remote branches"
+    }
+  },
+  {
+    "id": 4,
+    "title": "git switch -c feature",
+    "slug": "04-git-switch-c-feature",
+    "body": "create and move to a new branch",
+    "meta": {
+      "command": "git switch -c feature",
+      "what it does": "create and move to a new branch"
+    }
+  },
+  {
+    "id": 5,
+    "title": "git switch -",
+    "slug": "05-git-switch",
+    "body": "jump back to the previous branch",
+    "meta": {
+      "command": "git switch -",
+      "what it does": "jump back to the previous branch"
+    }
+  },
+  {
+    "id": 6,
+    "title": "git add -p",
+    "slug": "06-git-add-p",
+    "body": "stage interactively, hunk by hunk",
+    "meta": {
+      "command": "git add -p",
+      "what it does": "stage interactively, hunk by hunk"
+    }
+  },
+  {
+    "id": 7,
+    "title": "git commit --amend",
+    "slug": "07-git-commit-amend",
+    "body": "rewrite the last commit",
+    "meta": {
+      "command": "git commit --amend",
+      "what it does": "rewrite the last commit"
+    }
+  },
+  {
+    "id": 8,
+    "title": "git stash push -m wip",
+    "slug": "08-git-stash-push-m-wip",
+    "body": "park uncommitted work with a label",
+    "meta": {
+      "command": "git stash push -m wip",
+      "what it does": "park uncommitted work with a label"
+    }
+  },
+  {
+    "id": 9,
+    "title": "git stash pop",
+    "slug": "09-git-stash-pop",
+    "body": "restore the parked work",
+    "meta": {
+      "command": "git stash pop",
+      "what it does": "restore the parked work"
+    }
+  },
+  {
+    "id": 10,
+    "title": "git fetch --prune",
+    "slug": "10-git-fetch-prune",
+    "body": "refresh remotes, drop dead refs",
+    "meta": {
+      "command": "git fetch --prune",
+      "what it does": "refresh remotes, drop dead refs"
+    }
+  },
+  {
+    "id": 11,
+    "title": "git pull --rebase",
+    "slug": "11-git-pull-rebase",
+    "body": "replay local commits on top of upstream",
+    "meta": {
+      "command": "git pull --rebase",
+      "what it does": "replay local commits on top of upstream"
+    }
+  },
+  {
+    "id": 12,
+    "title": "git merge --no-ff topic",
+    "slug": "12-git-merge-no-ff-topic",
+    "body": "merge keeping an explicit merge commit",
+    "meta": {
+      "command": "git merge --no-ff topic",
+      "what it does": "merge keeping an explicit merge commit"
+    }
+  },
+  {
+    "id": 13,
+    "title": "git rebase -i HEAD~3",
+    "slug": "13-git-rebase-i-head-3",
+    "body": "squash or edit the last three commits",
+    "meta": {
+      "command": "git rebase -i HEAD~3",
+      "what it does": "squash or edit the last three commits"
+    }
+  },
+  {
+    "id": 14,
+    "title": "git revert <sha>",
+    "slug": "14-git-revert-sha",
+    "body": "undo a commit with a new commit",
+    "meta": {
+      "command": "git revert <sha>",
+      "what it does": "undo a commit with a new commit"
+    }
+  },
+  {
+    "id": 15,
+    "title": "git reset --hard HEAD~1",
+    "slug": "15-git-reset-hard-head-1",
+    "body": "drop the last commit locally",
+    "meta": {
+      "command": "git reset --hard HEAD~1",
+      "what it does": "drop the last commit locally"
+    }
+  },
+  {
+    "id": 16,
+    "title": "git cherry-pick <sha>",
+    "slug": "16-git-cherry-pick-sha",
+    "body": "copy one commit onto this branch",
+    "meta": {
+      "command": "git cherry-pick <sha>",
+      "what it does": "copy one commit onto this branch"
+    }
+  },
+  {
+    "id": 17,
+    "title": "git tag -a v1.0 -m release",
+    "slug": "17-git-tag-a-v1-0-m-release",
+    "body": "annotated release tag",
+    "meta": {
+      "command": "git tag -a v1.0 -m release",
+      "what it does": "annotated release tag"
+    }
+  },
+  {
+    "id": 18,
+    "title": "git push -u origin main",
+    "slug": "18-git-push-u-origin-main",
+    "body": "push and set upstream",
+    "meta": {
+      "command": "git push -u origin main",
+      "what it does": "push and set upstream"
+    }
+  },
+  {
+    "id": 19,
+    "title": "git blame -L 10,20 file",
+    "slug": "19-git-blame-l-10-20-file",
+    "body": "who touched those lines",
+    "meta": {
+      "command": "git blame -L 10,20 file",
+      "what it does": "who touched those lines"
+    }
+  },
+  {
+    "id": 20,
+    "title": "git worktree add ../wt hotfix",
+    "slug": "20-git-worktree-add-wt-hotfix",
+    "body": "second checkout, same repo",
+    "meta": {
+      "command": "git worktree add ../wt hotfix",
+      "what it does": "second checkout, same repo"
+    }
+  }
+]
